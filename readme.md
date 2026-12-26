@@ -1,5 +1,5 @@
 # Microsoft Edge Offline Installers (extract with 7-Zip)
-Stable release archive: https://github.com/Bush2021/edge_installer/releases
+Stable release archive: https://github.com/rnus699/edge_installe/releases
 
 > [!NOTE]
 > Microsoft direct links expire, so download promptly.
