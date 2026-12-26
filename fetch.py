@@ -226,7 +226,7 @@ def save_md():
         f.write("# Microsoft Edge Offline Installers (extract with 7-Zip)\n")
         f.write(
             "Stable release archive: "
-            "https://github.com/Bush2021/edge_installer/releases\n\n"
+            "https://github.com/rnus699/edge_installe/releases\n\n"
         )
         f.write("> [!NOTE]\n")
         f.write("> Microsoft direct links expire, so download promptly.\n\n")
