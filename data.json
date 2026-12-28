@@ -104,19 +104,19 @@
         "version": "162.0.4482.0"
     },
     "msedge-canary-win-x64": {
-        "file_name": "MicrosoftEdge_X64_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/23badd1d-8179-48f5-ae3b-8c7fbe790090?P1=1799006772&P2=404&P3=2&P4=DFHqJsqfeAPRzEBaJNR19gsZU0dfVbgcUpEgKDyNdOWj8pVmZp%2fVMrrYKMIFOB3DcXdCRcGTa%2bARC8zfMa%2bnGQ%3d%3d",
-        "size_in_bytes": 293526368,
-        "Sha1": "aQgHvvOYUg3D6ht7X3HbXKYZ8aM=",
-        "Sha256": "78ee930162cf05bf6d1d71c171f1d0a10f1cdcc2a8a415e20489e8b4abd7588c",
-        "version": "162.0.4482.0"
+        "file_name": "MicrosoftEdge_X64_162.0.4493.0.exe",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/01f46674-68f2-4204-893f-7faa441bd1e6?P1=1799103670&P2=404&P3=2&P4=nrr1rUfU8OvexXBsPEdFDVjhTUuVrNSDC2%2b0SJhlPfcnJhbCHQDs9aFu%2fYf9gY3TtVFPTlBBO1qzAc6NS4ABKQ%3d%3d",
+        "size_in_bytes": 293857120,
+        "Sha1": "BhzfnhT+s7z2tfBgGfkeivbmFQE=",
+        "Sha256": "6d2c4f8340517564bc4963008887e911c66eb8447963859044364396fefef559",
+        "version": "162.0.4493.0"
     },
     "msedge-canary-win-ARM64": {
-        "file_name": "MicrosoftEdge_ARM64_162.0.4482.0.exe",
-        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/801b79d5-5f33-4b7a-ba6f-142149cf19db?P1=1799006772&P2=404&P3=2&P4=dgqM%2fsrEQzVDjQ1P33lahmBUm2qnT%2bV3%2f173zr%2bp1uvP11dYIt%2bBW7AFztU%2fsdo4DO1pbMHJD40ZwqZyMFaoGw%3d%3d",
-        "size_in_bytes": 280852832,
-        "Sha1": "kpN0MxVjtTKoix7zxZTex3nW8bI=",
-        "Sha256": "a375ee15147d6ee967a0e500d0e1540bbf49b3475b9d6ae9f92b0b9878187df1",
-        "version": "162.0.4482.0"
+        "file_name": "MicrosoftEdge_ARM64_162.0.4493.0.exe",
+        "url": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/449a1fa2-6ef5-4fa7-b1ea-d421ae01b079?P1=1799103670&P2=404&P3=2&P4=Se9js9KpYa6j4P%2fkgH6gTE%2f5PDwHsMo%2bF1Qcj7SPlJP6ze1oGNOcfsgmEvujn5LSvq68aIcWXi%2bIuGEB6LYTNA%3d%3d",
+        "size_in_bytes": 282270600,
+        "Sha1": "EOQWWTdyUATlEuPDbkOyoeBVtFE=",
+        "Sha256": "a0fb10f1c61596d94e078397d70c91e3f31b72a851aa8929d6b787057231abb5",
+        "version": "162.0.4493.0"
     }
 }

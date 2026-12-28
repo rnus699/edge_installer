@@ -93,16 +93,16 @@ d76d7df93a908bc1912f28419306e821f220f444b265e37812bf1587b0681d93  MicrosoftEdge_
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
 | **x86** | `162.0.4482.0` | 184.43 MB | `5f9e5dcc505907ef...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/74257277-07e9-4895-b68f-0c7f4ee217f0?P1=1799006772&P2=404&P3=2&P4=bfhG5jKiLYd97G5qA%2bub9CjwkN1npRnt3pwfH1suTW71RyNDIKGqQd5OcpJxaVGn9vB56BiGAjsmco2rC3vhzw%3d%3d) |
-| **x64** | `162.0.4482.0` | 279.93 MB | `78ee930162cf05bf...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/23badd1d-8179-48f5-ae3b-8c7fbe790090?P1=1799006772&P2=404&P3=2&P4=DFHqJsqfeAPRzEBaJNR19gsZU0dfVbgcUpEgKDyNdOWj8pVmZp%2fVMrrYKMIFOB3DcXdCRcGTa%2bARC8zfMa%2bnGQ%3d%3d) |
-| **ARM64** | `162.0.4482.0` | 267.84 MB | `a375ee15147d6ee9...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/801b79d5-5f33-4b7a-ba6f-142149cf19db?P1=1799006772&P2=404&P3=2&P4=dgqM%2fsrEQzVDjQ1P33lahmBUm2qnT%2bV3%2f173zr%2bp1uvP11dYIt%2bBW7AFztU%2fsdo4DO1pbMHJD40ZwqZyMFaoGw%3d%3d) |
+| **x64** | `162.0.4493.0` | 280.24 MB | `6d2c4f8340517564...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/01f46674-68f2-4204-893f-7faa441bd1e6?P1=1799103670&P2=404&P3=2&P4=nrr1rUfU8OvexXBsPEdFDVjhTUuVrNSDC2%2b0SJhlPfcnJhbCHQDs9aFu%2fYf9gY3TtVFPTlBBO1qzAc6NS4ABKQ%3d%3d) |
+| **ARM64** | `162.0.4493.0` | 269.19 MB | `a0fb10f1c61596d9...` | [Download](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/449a1fa2-6ef5-4fa7-b1ea-d421ae01b079?P1=1799103670&P2=404&P3=2&P4=Se9js9KpYa6j4P%2fkgH6gTE%2f5PDwHsMo%2bF1Qcj7SPlJP6ze1oGNOcfsgmEvujn5LSvq68aIcWXi%2bIuGEB6LYTNA%3d%3d) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
 5f9e5dcc505907ef955de382c9463ed8a1826e349d20de6213e100ba5df7d578  MicrosoftEdge_X86_162.0.4482.0.exe
-78ee930162cf05bf6d1d71c171f1d0a10f1cdcc2a8a415e20489e8b4abd7588c  MicrosoftEdge_X64_162.0.4482.0.exe
-a375ee15147d6ee967a0e500d0e1540bbf49b3475b9d6ae9f92b0b9878187df1  MicrosoftEdge_ARM64_162.0.4482.0.exe
+6d2c4f8340517564bc4963008887e911c66eb8447963859044364396fefef559  MicrosoftEdge_X64_162.0.4493.0.exe
+a0fb10f1c61596d94e078397d70c91e3f31b72a851aa8929d6b787057231abb5  MicrosoftEdge_ARM64_162.0.4493.0.exe
 ```
 
 </details>
